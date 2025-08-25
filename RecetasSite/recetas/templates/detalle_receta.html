@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-4">
+    <h2>{{ receta.nombre }}</h2>
+    <img src="{{ receta.imagen.url }}" class="img-fluid mb-4">
+    <h4>Ingredientes</h4>
+    <p>{{ receta.ingredientes }}</p>
+    <h4>Instrucciones</h4>
+    <p>{{ receta.instrucciones }}</p>
+</div>
+{% endblock %}
